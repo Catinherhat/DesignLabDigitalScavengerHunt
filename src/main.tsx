@@ -46,7 +46,7 @@ function App() {
     <main>
       <section className="intro" ref={introRef} aria-label="Welcome to the Design Lab scavenger hunt">
         <div className="intro-glow" />
-        <nav><span className="brand">DL<span>_</span></span><span className="nav-label">INTERACTIVE TRAIL / 2026</span><span className="nav-count">01 / 02</span></nav>
+        <nav><img className="brand-logo" src="/design-lab-logo.png" alt="The Design Lab" /><span className="nav-label">INTERACTIVE TRAIL / 2026</span><span className="nav-count">01 / 02</span></nav>
         <div className="intro-content">
           <p className="eyebrow">WELCOME, CURIOUS HUMAN</p>
           <h1>The <em>Design</em> Lab</h1>
